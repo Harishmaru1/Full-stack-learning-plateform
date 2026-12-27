@@ -1,0 +1,49 @@
+{
+  "name": "stackpath-learning",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npm run build && node scripts/test.mjs && node scripts/games.mjs && node scripts/workshops.mjs",
+    "build": "node scripts/content.mjs && tsc --noEmit && vite build && node scripts/publish.mjs",
+    "dev": "node scripts/content.mjs && vite",
+    "preview": "vite preview",
+    "package": "npm run build && node scripts/publish.mjs --zip",
+    "test:browser": "node scripts/test.mjs && node scripts/games.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "description": "Trilingual full stack learning platform for Netlify",
+  "dependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-html": "^6.4.12",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-sql": "^6.10.0",
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "@uiw/react-codemirror": "^4.25.15",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.96.0",
+    "mingo": "^7.2.8",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "quickjs-emscripten": "^0.32.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "sql.js": "^1.17.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "type": "module",
+  "devDependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  },
+  "private": true
+}

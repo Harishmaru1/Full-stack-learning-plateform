@@ -1,0 +1,241 @@
+HTML tag, element और attribute में क्या अंतर है?
+HTML entities क्या हैं और क्यों लिखते हैं?
+HTML में कितने तरह की lists हैं?
+HTML में id और class attribute कैसे अलग हैं?
+Formatting tags कौन से हैं? उदाहरण दें।
+DOCTYPE क्यों लिखते हैं?
+head और body का क्या काम है?
+Inline और block element में क्या अंतर है?
+link और a tag में क्या फर्क है?
+HTML और HTML5 का क्या रिश्ता है?
+HTML form क्या काम करता है?
+Input के मुख्य types उदाहरण से समझाएँ।
+figure और img tag में क्या अंतर है?
+Meta tags क्यों ज़रूरी हैं और कितने प्रकार के हैं?
+Semantic elements क्या हैं?
+meter और progress में क्या फर्क है?
+SVG और Canvas में से क्या चुनें और क्यों?
+HTML में web storage कैसे काम करता है?
+HTML comment कैसे और क्यों लिखते हैं?
+खाली और void elements क्या होते हैं?
+Whitespace collapse होने से क्या फायदा है?
+Hyperlink क्या है और क्यों चाहिए?
+img में alt attribute क्यों ज़रूरी है?
+HTML और XHTML में क्या अंतर है?
+Absolute और relative URL कैसे अलग हैं?
+Form में action attribute का क्या काम है?
+Form में method attribute कैसे काम करता है?
+Marquee क्या था और अब उसकी जगह क्या लें?
+HTML में grouping tags क्या हैं?
+HTML में accessibility कैसे बढ़ाएँ?
+CSS से क्या फायदे मिलते हैं?
+CSS की क्या सीमाएँ हैं?
+Page में CSS जोड़ने के तरीके क्या हैं?
+CSS selectors के प्रकार उदाहरण से समझाएँ।
+CSS और CSS3 में क्या फर्क है?
+CSS में comment कब और कैसे लिखते हैं?
+CSS units क्या हैं और इनके प्रकार क्या हैं?
+CSS का box model समझाएँ।
+Relative और absolute positioning कैसे अलग हैं?
+CSS float क्या करता है?
+z-index कैसे काम करता है?
+visibility hidden और display none में क्या फर्क है?
+Transition और animation में क्या फर्क है?
+CSS frameworks क्या हैं और क्यों काम आते हैं?
+CSS में keyframes कैसे काम करते हैं?
+Media queries कब और कैसे लगाएँ?
+CSS functions क्या हैं?
+Responsive web design का क्या मतलब है?
+CSS preprocessor क्या है?
+Pseudo-elements और pseudo-classes में क्या फर्क है?
+CSS में Google Fonts कैसे लगाएँ?
+border-box और content-box में क्या फर्क है?
+Grid और Flexbox कब चुनें?
+!important का असर क्या होता है?
+CSS specificity कैसे तय होती है?
+CSS में रंग लिखने के तरीके क्या हैं?
+Margin collapse कब होता है?
+Grid और table का अलग उपयोग क्या है?
+Box shadow और drop shadow कैसे अलग हैं?
+Link की कौन सी states होती हैं?
+RGB और RGBA में क्या फर्क है?
+CSS preprocessor का काम कैसे होता है?
+CSS sprites क्या हैं?
+Media types कौन से होते हैं?
+BEM में class का नाम कैसे तय करते हैं?
+Flex container और flex items क्या हैं?
+align-items और align-content में क्या अंतर है?
+CSS में WebKit क्या है?
+box-sizing में border-box लेने का फायदा क्या है?
+Sass और Less कैसे अलग हैं?
+JavaScript के primitive types कौन से हैं?
+Primitive और object values में क्या फर्क है?
+null और undefined में क्या अंतर है?
+दो और तीन बराबर चिन्ह में क्या फर्क है?
+Implicit type coercion कैसे होता है?
+JavaScript में NaN क्या है?
+JavaScript में values और object references कैसे pass होते हैं?
+Strict mode क्या करता है?
+Hoisting क्या है?
+Temporal dead zone किसे कहते हैं?
+let, var और const का फर्क समझाएँ।
+JavaScript में debugger क्यों लगाते हैं?
+Function क्या है और क्या लौटाता है?
+IIFE किसे कहते हैं?
+Higher-order function क्या है?
+map, filter और reduce का काम समझाएँ।
+JavaScript में this किसे दिखाता है?
+Browser में window क्या है?
+call, apply और bind कैसे अलग हैं?
+Regex क्या है?
+Currying कैसे काम करती है?
+Scope और scope chain समझाएँ।
+Closure क्या है? उदाहरण दें।
+Callback function क्या है?
+Memoization कैसे काम करती है?
+DOM किसे कहते हैं?
+DOM और BOM में क्या अंतर है?
+Client और server पर JS में क्या फर्क है?
+Arrow function और सामान्य function कैसे अलग हैं?
+Rest और spread operators में क्या फर्क है?
+Promise क्या होता है?
+Call stack क्या है?
+localStorage और sessionStorage में क्या अंतर है?
+setTimeout और setInterval कैसे काम करते हैं?
+Asynchronous JavaScript क्या है?
+JavaScript code किस क्रम में चलता है?
+Destructuring कैसे करते हैं?
+JavaScript में prototype क्या है?
+Object-oriented JavaScript क्या है?
+ES6 में कौन सी नई सुविधाएँ आईं?
+Node.js क्या है और क्यों चाहिए?
+Babel क्या है और क्यों चाहिए?
+ES6 में class का क्या काम है?
+Class constructor क्या करता है?
+Object constructor और अपने constructor function में क्या अंतर है?
+JavaScript की मुख्य खूबियाँ क्या हैं?
+Object बनाने के कौन से तरीके हैं?
+Variable का नाम रखने के नियम क्या हैं?
+Import और export कैसे काम करते हैं?
+document और window में क्या अंतर है?
+Static और dynamic typing कैसे अलग हैं?
+exec और test में क्या फर्क है?
+अलग JavaScript file के क्या फायदे हैं?
+JavaScript में किस तरह के errors होते हैं?
+Generator function कैसे चलता है?
+WeakSet और WeakMap क्या हैं?
+Prototypal और classical inheritance कैसे अलग हैं?
+Event capturing और bubbling में क्या अंतर है?
+Pure और impure functions में क्या फर्क है?
+NodeList और HTMLCollection कैसे अलग हैं?
+React क्या है?
+React के फायदे क्या हैं?
+React की सीमाएँ क्या हैं?
+JSX क्या है?
+नया React app कैसे शुरू करें?
+npm क्या है?
+npm और Yarn में क्या अंतर है और कौन सा चुनें?
+package.json और package-lock.json कैसे अलग हैं?
+React component क्या है?
+React में props क्या हैं?
+React में state क्या है?
+Props और state में क्या अंतर है?
+Function और class components कैसे अलग हैं?
+Virtual DOM कैसे काम करता है?
+Prop drilling क्या है?
+React hooks क्या हैं?
+मुख्य React hooks का काम समझाएँ।
+useEffect कब और कैसे चलता है?
+Custom hook क्या है?
+React Strict Mode का क्या काम है?
+Bundler क्या है और क्यों चाहिए?
+React app की गति कैसे सुधारें?
+Component lifecycle के चरण क्या हैं?
+Controlled और uncontrolled components में क्या फर्क है?
+List में key क्यों चाहिए?
+React में higher-order function का क्या काम है?
+React Router DOM क्या करता है?
+Anchor और React Router Link में क्या फर्क है?
+Dynamic routes कैसे बनाएँ?
+Conditional rendering क्या है?
+React का reconciliation कैसे काम करता है?
+Redux Toolkit क्या है?
+Context और Redux Toolkit में क्या फर्क है और कब कौन सा चुनें?
+React DevTools क्यों ज़रूरी हैं?
+Redux DevTools का क्या फायदा है?
+Single-page application क्या है?
+Webpack और Babel का अलग काम क्या है?
+CDN क्या है और React में कैसे लगाएँ?
+useState और useReducer में क्या अंतर है?
+Axios क्या है?
+Redux में action, store और reducer का क्या काम है?
+Redux Toolkit में API call कैसे करें?
+Jest और React Testing Library क्या हैं?
+Lazy loading क्या है?
+Bundler की मुख्य सुविधाएँ क्या हैं?
+Frontend और backend development में क्या अंतर है?
+JavaScript और Node.js में क्या फर्क है?
+Async और sync functions कैसे अलग हैं?
+Node.js अंदर से कैसे काम करता है?
+npm क्या है और कैसे काम आता है?
+CommonJS और ES modules की syntax कैसे अलग है?
+package.json क्या काम करती है?
+Node.js का event loop कैसे काम करता है?
+Local, global और dev dependencies कैसे लगाएँ, बदलें और हटाएँ?
+Node.js project में packages कैसे संभालें?
+Node.js में Hello World server कैसे बनाएँ?
+Express क्या है और क्यों इस्तेमाल करें?
+पहला Express app कैसे बनाएँ?
+Callback hell क्या है और कैसे बचें?
+Backend में API का क्या काम है?
+Routing क्या है और कैसे लगाएँ?
+Node और Express में middleware कैसे काम करता है?
+HTTP requests के मुख्य methods कौन से हैं?
+HTTP status codes का अर्थ और उदाहरण दें।
+SQL और NoSQL databases में क्या फर्क है?
+MongoDB क्या है? फायदे और सीमाएँ बताएँ।
+Node.js को MongoDB से कैसे जोड़ें?
+Mongoose क्या है और क्यों लें?
+RDBMS और DBMS में क्या अंतर है?
+SQL constraints क्या हैं?
+Primary key और foreign key में क्या फर्क है?
+Join क्या है और किस तरह के joins होते हैं?
+Index क्या है और इसके प्रकार क्या हैं?
+Query क्या होती है?
+SQL में किस तरह के रिश्ते बनते हैं?
+Normalization और denormalization में क्या अंतर है?
+TRUNCATE, DELETE और DROP कैसे अलग हैं?
+Node और Express में errors कैसे संभालें?
+Backend में input validation और sanitization कैसे करें?
+Backend में CORS कैसे संभालें?
+REST API बनाते समय किन बातों का ध्यान रखें?
+Stateless और stateful communication में क्या अंतर है?
+API के अलग versions कैसे संभालें?
+Rate limiting क्यों और कैसे लगाएँ?
+Real-time बातचीत में WebSocket का क्या काम है?
+Caching से backend की गति कैसे बढ़ती है?
+Backend में caching कैसे लागू करें?
+Database transactions कैसे संभालें?
+Sharding से database कैसे बढ़ता है?
+Database index गति पर क्या असर डालता है?
+Authentication और authorization कैसे काम करते हैं?
+Backend में निजी data कैसे बचाएँ?
+Node.js में worker threads क्या हैं?
+Containers से deployment कैसे आसान होता है?
+Server खराब होने पर service कैसे चालू रखें?
+Reverse proxy का क्या काम है?
+Horizontal और vertical scaling में क्या फर्क है?
+लंबे समय चलने वाले काम कैसे संभालें?
+Node.js clustering क्या है और कैसे करें?
+Access और refresh tokens में क्या अंतर है?
+Serverless computing क्या है और कहाँ काम आती है?
+Backend को आम सुरक्षा समस्याओं से कैसे बचाएँ?
+Event-driven architecture कैसे काम करता है?
+Microservices के क्या फायदे और सीमाएँ हैं?
+Service mesh का क्या काम है?
+Distributed system में load balancer क्या करता है?
+Message queues क्यों ज़रूरी हैं?
+Distributed database में eventual consistency क्या है?
+Backend में logging और error handling कैसे करें?
+Task scheduler कैसे बनाएँ?
+Backend में data को सही और सुरक्षित कैसे रखें?

@@ -1,0 +1,100 @@
+Double a number|दोगुना करें|x*2
+Square the number|वर्ग निकालें|x*x
+Return the absolute value|धनात्मक दूरी दें|Math.abs(x)
+Cube the number|घन निकालें|x**3
+Is the integer even?|क्या संख्या सम है?|x%2===0
+Is the number positive?|क्या संख्या धनात्मक है?|x>0
+Convert Celsius to Fahrenheit|Celsius को Fahrenheit करें|x*9/5+32
+Convert hours to minutes|घंटों से मिनट बनाएँ|x*60
+Return the last digit ignoring sign|चिन्ह हटाकर आखिरी अंक दें|Math.abs(x)%10
+Clamp a number to 0 through 10|संख्या को 0 से 10 तक सीमित करें|Math.min(10,Math.max(0,x))
+Return the sign as -1, 0 or 1|चिन्ह को -1, 0 या 1 में दें|Math.sign(x)
+Is the number divisible by 3 and 5?|क्या संख्या 3 और 5 दोनों से कटती है?|x%15===0
+Give the sum from 1 to n|1 से n तक जोड़ दें|x*(x+1)/2
+Return n factorial|n का factorial दें|Array.from({length:x},(_,i)=>i+1).reduce((a,b)=>a*b,1)
+Check whether n is prime|क्या n अभाज्य है?|x>1&&Array.from({length:Math.max(0,x-2)},(_,i)=>i+2).every(i=>x%i!==0)
+Sum the decimal digits|सभी अंक जोड़ें|String(x).split("").reduce((a,b)=>a+Number(b),0)
+Count the set bits|Binary में 1 गिनें|x.toString(2).split("1").length-1
+Write the number as a binary string|Binary string दें|x.toString(2)
+List all positive divisors of n|n के सभी धनात्मक भाजक दें|Array.from({length:x},(_,i)=>i+1).filter(i=>x%i===0)
+List squares from 1 through n|1 से n तक के वर्ग दें|Array.from({length:x},(_,i)=>(i+1)**2)
+Convert text to uppercase|बड़े अक्षर करें|x.toUpperCase()
+Convert text to lowercase|छोटे अक्षर करें|x.toLowerCase()
+Trim surrounding spaces|दोनों तरफ की जगह हटाएँ|x.trim()
+Return the first character or empty text|पहला अक्षर या खाली text दें|x.slice(0,1)
+Return the last character or empty text|आखिरी अक्षर या खाली text दें|x.slice(-1)
+Reverse the text|Text उल्टा करें|[...x].reverse().join("")
+Remove whitespace|सभी खाली जगह हटाएँ|x.replace(/\s/g,"")
+Count English vowels ignoring case|बड़े छोटे सभी English स्वर गिनें|(x.match(/[aeiou]/gi)||[]).length
+Count words separated by whitespace|खाली जगह से अलग शब्द गिनें|x.split(/\s+/).filter(Boolean).length
+Repeat the text three times|Text तीन बार दें|x.repeat(3)
+Capitalize the first character only|सिर्फ पहला अक्षर बड़ा करें|x.charAt(0).toUpperCase()+x.slice(1)
+Check exact palindrome|क्या उल्टा text बिल्कुल समान है?|x===[...x].reverse().join("")
+Remove duplicate characters in first-seen order|पहले क्रम में दोहराए अक्षर हटाएँ|[...new Set(x)].join("")
+Replace each space with a hyphen|हर space को hyphen करें|x.replaceAll(" ","-")
+Extract ASCII digits as text|सिर्फ अंक का text निकालें|x.replace(/[^0-9]/g,"")
+Sort characters by UTF-16 order|UTF-16 क्रम में अक्षर लगाएँ|x.split("").sort().join("")
+Reverse word order and join with single spaces|शब्दों का क्रम उल्टा कर एक space से जोड़ें|x.split(/\s+/).filter(Boolean).reverse().join(" ")
+Make a lowercase URL slug from alphanumeric runs|अक्षर और अंक के समूह से छोटे अक्षर वाला slug बनाएँ|(x.toLowerCase().match(/[a-z0-9]+/g)||[]).join("-")
+Remove English vowels ignoring case|सभी English स्वर हटाएँ|x.replace(/[aeiou]/gi,"")
+Count distinct characters|अलग अक्षर गिनें|new Set(x).size
+Return the length of the longest word|सबसे लंबे शब्द की लंबाई दें|Math.max(...x.split(/\s+/).map(w=>w.length))
+Mask all but the last four characters with stars|आखिरी चार छोड़कर बाकी को तारा करें|x.slice(-4).padStart(x.length,"*")
+Is the text purely decimal digits and nonempty?|क्या खाली नहीं है और सिर्फ अंक हैं?|/^\d+$/.test(x)
+Double each character|हर अक्षर दो बार दें|[...x].map(c=>c+c).join("")
+Count uppercase ASCII letters|बड़े English अक्षर गिनें|(x.match(/[A-Z]/g)||[]).length
+Sum the array|Array का जोड़ दें|x.reduce((a,b)=>a+b,0)
+Multiply all values|सभी मान का गुणनफल दें|x.reduce((a,b)=>a*b,1)
+Return the smallest value|सबसे छोटा मान दें|Math.min(...x)
+Return the largest value|सबसे बड़ा मान दें|Math.max(...x)
+Return the arithmetic mean|औसत दें|x.reduce((a,b)=>a+b,0)/x.length
+Return the range (max minus min)|सबसे बड़े से सबसे छोटा घटाएँ|Math.max(...x)-Math.min(...x)
+Keep only even values|सिर्फ सम मान रखें|x.filter(n=>n%2===0)
+Keep only odd values|सिर्फ विषम मान रखें|x.filter(n=>n%2!==0)
+Keep positive numbers|धनात्मक मान रखें|x.filter(n=>n>0)
+Remove zeros|शून्य हटाएँ|x.filter(Boolean)
+Square each item|हर मान का वर्ग दें|x.map(n=>n*n)
+Return each absolute value|हर मान से ऋण चिन्ह हटाएँ|x.map(Math.abs)
+Double each item|हर मान दोगुना करें|x.map(n=>n*2)
+Sort numerically ascending|छोटे से बड़े क्रम में रखें|[...x].sort((a,b)=>a-b)
+Sort numerically descending|बड़े से छोटे क्रम में रखें|[...x].sort((a,b)=>b-a)
+Reverse the array|Array उल्टा करें|[...x].reverse()
+Rotate left once|एक बार बाएँ घुमाएँ|x.slice(1).concat(x[0])
+Rotate right once|एक बार दाएँ घुमाएँ|[x.at(-1),...x.slice(0,-1)]
+Remove duplicates preserving order|क्रम रखकर दोहराव हटाएँ|[...new Set(x)]
+Count distinct values|अलग मान गिनें|new Set(x).size
+Check for any duplicate|क्या कोई मान दो बार है?|new Set(x).size!==x.length
+Check if sorted in nondecreasing order|क्या क्रम में कोई घटाव नहीं है?|x.every((v,i)=>!i||x[i-1]<=v)
+Return the first negative index or -1|पहले ऋण मान की जगह या -1 दें|x.findIndex(n=>n<0)
+Return the first index of the maximum|सबसे बड़े मान की पहली जगह दें|x.indexOf(Math.max(...x))
+Check whether every item is positive|क्या सभी मान धनात्मक हैं?|x.every(n=>n>0)
+Count zeros|शून्य गिनें|x.filter(n=>n===0).length
+Return a comma-separated string|Comma से string बनाएँ|x.join(",")
+Keep values at even indices|सम जगह के मान रखें|x.filter((n,i)=>i%2===0)
+Take the first three items|पहले तीन मान दें|x.slice(0,3)
+Take the final two items|आखिरी दो मान दें|x.slice(-2)
+Return all adjacent differences (next minus previous)|पास वाले मान का अंतर दें|x.slice(1).map((n,i)=>n-x[i])
+Compute prefix sums|हर जगह तक जोड़ दें|x.map((_,i)=>x.slice(0,i+1).reduce((a,b)=>a+b,0))
+Return the second largest distinct value or null|दूसरा बड़ा अलग मान या null दें|[...new Set(x)].sort((a,b)=>b-a)[1]??null
+Median of a numeric array|बीच का मान निकालें|((a,i)=>a.length%2?a[i]:(a[i]+a[i-1])/2)([...x].sort((a,b)=>a-b),Math.floor(x.length/2))
+Move zeros to the end keeping other order|बाकी क्रम रखकर शून्य अंत में रखें|x.filter(Boolean).concat(x.filter(n=>!n))
+Return values occurring exactly once|सिर्फ एक बार आए मान दें|x.filter(v=>x.indexOf(v)===x.lastIndexOf(v))
+Count adjacent equal pairs|पास की समान जोड़ियाँ गिनें|x.slice(1).filter((v,i)=>v===x[i]).length
+Return the largest adjacent pair sum|पास वाली जोड़ी का सबसे बड़ा जोड़ दें|Math.max(...x.slice(1).map((v,i)=>v+x[i]))
+Split into consecutive pairs, keep leftover|दो दो के समूह और बचा मान रखें|Array.from({length:Math.ceil(x.length/2)},(_,i)=>x.slice(i*2,i*2+2))
+Sum values larger than the first|पहले से बड़े सभी मान जोड़ें|x.filter(v=>v>x[0]).reduce((a,b)=>a+b,0)
+Return a frequency object|हर मान की गिनती का object दें|x.reduce((m,v)=>{m[v]=(m[v]||0)+1;return m},{})
+Return largest product of any two distinct positions|अलग जगह के दो मान का सबसे बड़ा गुणनफल दें|Math.max(...x.flatMap((a,i)=>x.slice(i+1).map(b=>a*b)))
+Find the longest run of equal values|एक जैसे मान की सबसे लंबी कड़ी दें|x.reduce(([best,run],v,i)=>{const r=v===x[i-1]?run+1:1;return [Math.max(best,r),r]},[0,0])[0]
+Return all local peaks strictly above both neighbors|दोनों पड़ोसियों से बड़े मान दें|x.filter((v,i)=>v>x[i-1]&&v>x[i+1])
+Replace each value by the product of all other items|हर मान की जगह बाकी का गुणनफल दें|x.map((_,i)=>x.reduce((a,b,j)=>i===j?a:a*b,1))
+Return the maximum nonempty subarray sum|लगातार हिस्से का सबसे बड़ा जोड़ दें|x.reduce(([best,last],v)=>{const n=Math.max(v,last+v);return [Math.max(best,n),n]},[-Infinity,0])[0]
+Count pairs of indices with sum zero|शून्य जोड़ वाली जोड़ियाँ गिनें|x.reduce((n,v,i)=>n+x.slice(i+1).filter(y=>y===-v).length,0)
+Find the first missing positive integer|पहला गायब धनात्मक पूर्णांक दें|Array.from({length:x.length+1},(_,i)=>i+1).find(v=>!x.includes(v))
+Return the longest strictly increasing contiguous length|लगातार बढ़ते हिस्से की अधिकतम लंबाई दें|x.reduce(([m,n],v,i)=>{const r=v>x[i-1]?n+1:1;return [Math.max(r,m),r]},[0,0])[0]
+Compute the sum of squares of even values|सम मान के वर्ग जोड़ें|x.filter(v=>v%2===0).reduce((a,b)=>a+b*b,0)
+Find the first equilibrium index with equal left and right sums|दोनों तरफ बराबर जोड़ की पहली जगह या -1 दें|x.findIndex((_,i)=>x.slice(0,i).reduce((a,b)=>a+b,0)===x.slice(i+1).reduce((a,b)=>a+b,0))
+Maximum profit from one buy then sell or zero|पहले खरीद फिर बेचकर सबसे बड़ा लाभ या शून्य दें|Math.max(0,...x.map((v,i)=>v-Math.min(...x.slice(0,i+1))))
+Return the next strictly greater value to the right for each item or null|हर जगह के दाएँ पहला बड़ा मान या null दें|x.map((v,i)=>x.slice(i+1).find(n=>n>v)??null)
+Find the length of the longest consecutive set of integers|बिना अंतर वाले सबसे लंबे समूह की लंबाई दें|Math.max(...x.map(v=>{let n=1;while(x.includes(v+n))n++;return n}))
+Count inversions (i before j and x[i] greater than x[j])|बड़े मान के बाद छोटे वाली जोड़ियाँ गिनें|x.reduce((n,v,i)=>n+x.slice(i+1).filter(y=>v>y).length,0)

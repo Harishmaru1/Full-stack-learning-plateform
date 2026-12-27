@@ -1,0 +1,58 @@
+import React, { useState } from "react";
+import { useApp, Code, Go } from "./core";
+const labText = `internet|Trace one page load|एक page का सफर देखें|A domain works like a contact name. DNS finds the number and HTTP carries the conversation.|Domain संपर्क के नाम जैसा है। DNS नंबर खोजता है और HTTP बातचीत पहुँचाता है।|Open DevTools, choose Network and reload this page. Select the first document request. Compare its status, content type and response with a font request.|DevTools में Network खोलकर page फिर लाएँ। पहली document request चुनें। उसका status, content type और जवाब font की request से मिलाएँ।|GET / → text/html · GET /assets/… → font/woff2|One page can need several requests. A cached resource might need no network transfer at all.|एक page को कई requests लग सकती हैं। Cache में पहले से रखी file को दोबारा लाना ज़रूरी नहीं है।
+html|Label a form field|Form को नाम दें|A label is a nameplate. Its for value should identify exactly one control by id.|Label नाम की पट्टी जैसा है। उसका for एक id से सही field पहचानता है।|Paste this example in the HTML tab. Click the word City. Now change just the input id and click again.|HTML tab में उदाहरण डालें। City पर click करें। अब सिर्फ input की id बदलकर फिर click करें।|<label for="city">City</label> <input id="city" name="place">|Matching for and id moves focus to the input. The name property instead controls which key is submitted.|समान for और id से input पर focus जाता है। भेजी जाने वाली key को name तय करता है।
+css|Predict a box width|Box की चौड़ाई निकालें|Think of content as a parcel, padding as wrapping and border as the carton. Margin is room between cartons.|Content सामान है, padding उसके चारों तरफ का कागज़ और border डिब्बा है। Margin दो डिब्बों की दूरी है।|Paste the rule in CSS. Calculate the visible width, then add box-sizing:border-box and compare.|CSS में rule लगाएँ। दिखने वाली चौड़ाई निकालें फिर box-sizing:border-box जोड़कर मिलाएँ।|h1 { width:200px; padding:16px; border:2px solid teal; }|The default width is 200 + 32 + 4 = 236px. With border-box the outside width stays 200px and content shrinks to 164px.|पहले 200 + 32 + 4 यानी 236px है। border-box में बाहर 200px और अंदर 164px बचते हैं।
+javascript|Trace a closure|Closure का नतीजा देखें|A closure behaves like a private notebook that a function can still read after its outer call ends.|Closure निजी कॉपी जैसा है। बाहर का काम पूरा होने के बाद भी function उसमें लिखी value पढ़ सकता है।|Predict three printed values. Replace the final make() with a and compare what survives between calls.|तीनों नतीजे सोचें। आखिरी make() की जगह a रखकर देखें कि कौन सा मान बचा है।|function make(){ let count=0; return ()=>++count } const a=make(); console.log(a(),a(),make()())|The output is 1, 2, 1. A new make call starts a new counter. Using a() for the last call gives 3.|नतीजा 1, 2, 1 है। नया make नई गिनती शुरू करता है। आखिरी बार a() से 3 मिलेगा।
+git|Inspect a staged snapshot|Stage की copy देखें|Staging is a packing area. Only selected changes enter the next commit.|Stage सामान बाँधने की जगह है। सिर्फ चुने बदलाव अगले commit में जाते हैं।|In a new repository create a README, stage it and then add another line without staging. Compare both diff commands.|नई repository में README बनाकर stage करें। एक और line बिना stage किए लिखें और दोनों diff देखें।|git add README.md → edit README.md → git diff → git diff --cached|The first diff compares working files with the index. The cached diff shows staged work. Saving a file does not stage it.|पहला diff files को index से मिलाता है। दूसरा stage का बदलाव दिखाता है। File save करने से stage नहीं होती।
+react|Queue two updates|दो बदलाव साथ करें|Each render hands its handlers a snapshot. Two actions can read the same snapshot even after asking for a change.|हर render अपने handlers को उसी समय की copy देता है। दो actions बदलाव माँगने के बाद भी वही copy पढ़ सकते हैं।|In a Vite React counter, put the two updates in a single click handler. Compare with two calls to setN(n+1).|Vite React counter के एक click में दोनों बदलाव लगाएँ। दो बार setN(n+1) लिखकर फर्क देखें।|const [n,setN]=useState(0); function add(){ setN(v=>v+1); setN(v=>v+1) }|Updater functions receive the queued value, yielding 2 from 0. Two snapshot replacements both request 1.|Updater को पिछला नया मान मिलता है इसलिए 0 से 2 होगा। दोनों सीधे बदलाव 1 ही माँगते हैं।
+nodejs|Compare task order|काम का क्रम देखें|The event loop is like a desk that takes ready work after the current call returns.|Event loop ऐसी मेज़ है जो अभी का काम पूरा होने पर अगली तैयार पर्ची लेती है।|Run this as a local .mjs file. Predict whether the zero-delay timer can interrupt synchronous work.|इसे local .mjs file में चलाएँ। सोचें कि बिना देरी वाला timer चलती line को बीच में रोक सकता है या नहीं।|console.log("A"); setTimeout(()=>console.log("B"),0); Promise.resolve().then(()=>console.log("C")); console.log("D")|A D C B. Promise reactions are microtasks. The timer must wait for current work and microtasks to finish.|A D C B। Promise का काम microtask है। Timer को अभी का काम और microtasks पूरे होने तक रुकना होगा।
+express|Follow middleware order|Middleware का क्रम देखें|Think of airport checkpoints. Each one either sends a traveler forward or stops the journey.|हर जाँच पर यात्री आगे जाता है या वहीं रुकता है। Middleware भी request को आगे भेजता या जवाब देता है।|Install express in a local Node project. Run this server and visit /books. Move the middleware after the route and try again.|Local Node में express लगाकर server चलाएँ और /books खोलें। Middleware को route के बाद रखकर फिर देखें।|import express from "express"; const app=express(); app.use((req,res,next)=>{res.set("X-Lab","yes"); next()}); app.get("/books",(req,res)=>res.json([])); app.listen(3000)|Only the first order sets X-Lab. A route ending a response normally does not continue to later middleware.|पहले क्रम में X-Lab मिलता है। जवाब पूरा करने वाला route सामान्य रूप से अगले middleware को नहीं बुलाता।
+mysql|Compare with the class average|कक्षा के औसत से तुलना करें|The inner query computes one benchmark. The outer query checks each student against that number.|अंदर वाली query एक मान निकालती है। बाहर वाली हर छात्र का score उससे मिलाती है।|Run the query on the sample students. Change greater-than to less-than. Predict the names before running again.|नमूने के students पर चलाएँ। बड़े के चिन्ह को छोटे में बदलें। चलाने से पहले नाम सोचें।|SELECT name FROM students WHERE score > (SELECT AVG(score) FROM students) ORDER BY score DESC;|The mean is about 82.67. Asha and Dev are above it, Mira is below it. The average must be calculated over all rows.|औसत करीब 82.67 है। Asha और Dev ऊपर हैं और Mira नीचे। औसत सभी rows पर निकालें।
+mongodb|Build a range filter|सीमा वाला filter बनाएँ|A filter is a checklist. A document must satisfy both checks on score.|Filter शर्तों की list है। Document के score पर दोनों शर्तें लगती हैं।|Use the MongoDB tab to find scores between 72 inclusive and 92 exclusive. Change the final operator to $lte.|MongoDB tab में 72 से लेकर 92 से कम तक खोजें। आखिरी operator को $lte में बदलें।|{"score":{"$gte":72,"$lt":92}}|Mira and Dev match first. Including the upper boundary adds Asha. Use one score key to avoid overwriting conditions.|पहले Mira और Dev मिलते हैं। ऊपर की सीमा भी लेने पर Asha मिलती है। एक ही score key में दोनों शर्तें लिखें।
+mern|Trace a saved order|Order का सफर देखें|The API is a counter between a shop window and a stockroom. The server must check every order itself.|API दुकान और गोदाम के बीच का काउंटर है। Server को हर order खुद जाँचना चाहिए।|Open the e-commerce workshop in two tabs. Add an order in one and watch Network in the other. Reload both tabs.|E-commerce workshop दो tabs में खोलें। एक में order जोड़ें और दूसरी में Network देखें। दोनों फिर खोलें।|POST /api/orders → save → /changes → GET /api/orders|The server saves before notifying clients. A refresh loads the shared record. A real checkout must also look up prices on the server.|Server पहले data बचाता है फिर खबर देता है। Refresh में वही data मिलता है। असली checkout में server खुद कीमत निकाले।
+typescript|Narrow a union|Union का type पहचानें|A union is a parcel that can hold different items. Check the label before using type-specific methods.|Union ऐसा डिब्बा है जिसमें अलग चीज़ें आ सकती हैं। खास method से पहले label जाँचें।|Compile this with strict checks, then remove the typeof branch and try calling trim on x directly.|Strict जाँच में चलाएँ। फिर typeof हटाकर सीधे x पर trim चलाने की कोशिश करें।|function label(x: string \u007c number){ return typeof x==="string" ? x.trim() : x.toFixed(0) }|Only strings support trim. The guard narrows the true branch to string and the other branch to number.|trim सिर्फ string के पास है। Guard सही रास्ते में string और दूसरे में number तय करता है।
+system-design|Compare cache hits and misses|Cache का फायदा मापें|A nearby shelf speeds repeated requests, but someone must replace outdated copies.|पास रखी copy से बार बार पढ़ना तेज है पर पुरानी copy को बदलना पड़ता है।|Estimate mean latency when 90% of reads cost 2ms and the other 10% take 82ms total. Then try a 50% hit rate.|90% काम 2ms और बाकी 10% कुल 82ms में हो तो औसत निकालें। फिर 50% hit rate पर देखें।|0.9 × 2 + 0.1 × 82 = 10ms|At 50% the mean rises to 42ms. Compare equal workloads. A mean can hide very slow requests.|50% पर औसत 42ms है। समान काम की तुलना करें। औसत में बहुत धीमी requests छिप सकती हैं।
+dsa|Shrink a search range|खोज का हिस्सा घटाएँ|A sorted dictionary lets you discard half the pages after one comparison.|क्रम वाली शब्दकोश में एक बार देखकर आधे पन्ने छोड़ सकते हैं।|Trace each midpoint to locate 9 in the sorted list. What changes if the target is 8?|क्रम वाली list में हर बीच की जगह देखकर 9 खोजें। अगर 8 खोजें तो क्या बदलेगा?|[1,3,5,7,9,11,13] → middle 7 → 11 → 9|Index 4 contains 9. For 8 the lower bound passes the upper bound. Use a distinct missing result such as -1.|जगह 4 पर 9 है। 8 खोजने में निचली सीमा ऊपर से आगे निकलती है। न मिलने पर -1 दें।
+career|Explain a project decision|Project का फैसला समझाएँ|Think of a project story as a before-and-after test. The interviewer needs to know what you changed.|Project की कहानी में पहले और बाद का फर्क दिखाएँ। Interview लेने वाले को अपना काम बताएँ।|Pick a project and write a two-minute summary. Mention the user, one constraint, one technical decision and how you checked the result.|एक project का दो मिनट का सार लिखें। User, एक सीमा, एक तकनीकी फैसला और नतीजा कैसे जाँचा यह बताएँ।|Problem → decision → evidence → tradeoff|Use a real test or measurement. Explain what you would change for ten times the traffic.|असली test या माप दें। दस गुना traffic पर क्या बदलेंगे यह समझाएँ।`;
+const labs = Object.fromEntries(
+  labText
+    .replace("string | number", "string ~ number")
+    .split("\n")
+    .map((line) => {
+      const [key, ...fields] = line.split("|");
+      return [key, fields];
+    }),
+);
+export function Lab({ b }) {
+  const { t } = useApp(),
+    [en, hi, ae, ah, task, th, example, result, rh] = labs[b.group];
+  const link = ["html", "css", "javascript", "mysql", "mongodb"].includes(
+    b.group,
+  )
+    ? "/playground?lab=" + b.group
+    : b.group === "mern"
+      ? "/projects/21"
+      : null;
+  return (
+    <section className="panel column">
+      <small className="accent">{t("Course lab", "कोर्स अभ्यास")}</small>
+      <h3>{t(en, hi)}</h3>
+      <p>{t(ae, ah)}</p>
+      <p>{t(task, th)}</p>
+      <Code text={example.replace(" ~ ", " | ")} />
+      <details>
+        <summary>{t("Check your prediction", "नतीजा मिलाएँ")}</summary>
+        <p>{t(result, rh)}</p>
+      </details>
+      {link && (
+        <div>
+          <Go to={link}>{t("Try it", "आज़माएँ")}</Go>
+        </div>
+      )}
+    </section>
+  );
+}
+export function labCode(g) {
+  return labs[g]?.[6];
+}
